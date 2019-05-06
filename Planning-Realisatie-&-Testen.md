@@ -1,8 +1,7 @@
-**  Realisatie & Testen  **
+# Realisatie & Testen
 
-Wat moet er allemaal in de website komen?
 
-Routing:
+## Routing:
   - Adminpanel
     - Registreerpagina (Admins only)
     - Beheergebruikerspagina (Admins only)
@@ -16,7 +15,7 @@ Routing:
   - Contact & Links
   - Inlogscherm
 
-Database & Migratie:
+## Database & Migratie:
   - Users
   - Content
  
