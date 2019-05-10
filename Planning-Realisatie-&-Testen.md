@@ -1,6 +1,6 @@
 # Realisatie & Testen
 
-## Laravel Project     - Yustin
+## Laravel Project aanmaken - Yustin
 
 ## Routing:
   - Adminpanel 
