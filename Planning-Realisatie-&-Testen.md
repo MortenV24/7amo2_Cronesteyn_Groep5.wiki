@@ -2,21 +2,21 @@
 
 
 ## Routing:
-  - Adminpanel
-    - Registreerpagina (Admins only)
-    - Beheergebruikerspagina (Admins only)
-    - Contentbeheerpagina (Admins & Moderators)
-    - Aanpassen profiel (Admins & Moderators)
-  - Homepage
-  - Activiteiten
-  - Parkvereniging
-  - Vogelwerkgroep
-  - Foto's 
-  - Contact & Links
-  - Inlogscherm
+  - Adminpanel 
+    - Registreerpagina (Admins only)              - Morten
+    - Beheergebruikerspagina (Admins only)        - Yaimo
+    - Contentbeheerpagina (Admins & Moderators)   - Yustin
+    - Aanpassen profiel (Admins & Moderators)     - Degene die tijd over heeft
 
-## Database & Migratie:
-  - Users
-  - Content
+  - Homepage           - Morten
+  - Activiteiten       - Yaimo
+  - Parkvereniging     - Yustin
+  - Vogelwerkgroep     - Morten
+  - Foto's             - Yaimo
+  - Contact & Links    - Yustin
+  - Inlogscherm        - Morten
+
+## Database & Migratie - Yaimo, Morten & Yustin
+ 
  
 
