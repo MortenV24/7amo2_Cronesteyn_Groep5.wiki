@@ -1,7 +1,7 @@
 Week 1:
 
-- Voorbereiding
-- Laravel project opzetten & inrichten
-- Database opzetten & inrichten
-- GitHub opzetten & inrichten
-- Begin maken homepage gezamenlijk zodat we een globaal idee hebben hoe dingen eruit moeten gaan zien
+- Voorbereiding X
+- Laravel project opzetten & inrichten X
+- Database opzetten & inrichten X
+- GitHub opzetten & inrichten X
+- Verschillende componenten zoals de nav bar maken zodat elke pagina dezelfde navbar heeft.
