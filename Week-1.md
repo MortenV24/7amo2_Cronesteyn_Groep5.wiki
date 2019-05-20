@@ -1,7 +1,7 @@
 Week 1:
 
   **Morten:**
-    **Heeft gewerkt aan: **
+    **Heeft gewerkt aan:**
     GitHub opzetten en ingericht.
     Voorbereidingen treffen over hoe wij het met zijn 3en willen hebben.
 
@@ -15,7 +15,7 @@ Week 1:
       Laravel project opzetten en inrichten.
       Voorbereidingen treffen over hoe wij het met zijn 3en willen hebben.
 
-**Wat ging goed? **
+**Wat ging goed?**
   Alles ging goed en vooral het overleggen en het eens worden met elkaar hoe we het project willen 
   realiseren ging goed omdat we het eens waren met elkaars ideeën 
 
