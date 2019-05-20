@@ -1,16 +1,17 @@
 Week 1:
 
-**  Morten:**
-  **- Heeft gewerkt aan: **
+**  Morten:
+  - Heeft gewerkt aan: **
     GitHub opzetten en ingericht.
     Voorbereidingen treffen over hoe wij het met zijn 3en willen hebben.
 
-** Yaimo:**
-  **- Heeft gewerkt aan:** 
+** Yaimo:
+  - Heeft gewerkt aan:** 
       Database opgezet en ingericht.
       Voorbereidingen treffen over hoe wij het met zijn 3en willen hebben.
-** Yustin:**
-  **- Heeft gewerkt aan:**
+
+** Yustin:
+  - Heeft gewerkt aan:**
       Laravel project opzetten en inrichten.
       Voorbereidingen treffen over hoe wij het met zijn 3en willen hebben.
 
