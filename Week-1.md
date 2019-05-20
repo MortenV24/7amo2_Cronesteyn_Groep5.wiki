@@ -2,7 +2,7 @@
 
   **Morten:**
 
-    **Heeft gewerkt aan:**
+  **Heeft gewerkt aan:**
     GitHub opzetten en ingericht.
     Voorbereidingen treffen over hoe wij het met zijn 3en willen hebben.
 
@@ -14,7 +14,7 @@
 
    **Yustin:**
 
-    **Heeft gewerkt aan:**
+   **Heeft gewerkt aan:**
       Laravel project opzetten en inrichten.
       Voorbereidingen treffen over hoe wij het met zijn 3en willen hebben.
 
