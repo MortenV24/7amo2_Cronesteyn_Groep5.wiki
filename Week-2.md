@@ -18,6 +18,8 @@ Yustin heeft ook een beginnetje gemaakt aan de navbar
    **Yustin:**
 
    **Heeft gewerkt aan:**
+     ik heb aan de banner gewerkt 
+     en beginnetje van de content
 
 
 
