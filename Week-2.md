@@ -11,6 +11,7 @@
   **Yaimo:**
 
   **Heeft gewerkt aan:**
+      Beginnetje aan gebruikers beheren gemaakt.
 
 
 
