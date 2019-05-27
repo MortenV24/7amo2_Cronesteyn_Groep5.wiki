@@ -6,7 +6,7 @@ Yustin heeft ook een beginnetje gemaakt aan de navbar
   **Morten:**
 
   **Heeft gewerkt aan:**
-
+ Routing Vogelwerkgroep & Homepage
 
 
   **Yaimo:**
