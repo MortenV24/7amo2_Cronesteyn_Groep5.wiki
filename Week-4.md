@@ -1,19 +1,20 @@
-Week 4:
-Morten:
+# Week 4:
+
+**Morten:**
 
    Heeft gewerkt aan: Homepage
 
 
-Yaimo:
+**Yaimo:**
 
    Heeft gewerkt aan: Activiteitenpagina
 
-Yustin:
+**Yustin:**
 
    Heeft gewerkt aan: Parkverenigingen
 
-Wat ging goed?
+**Wat ging goed?**
   Eigenlijk alles wel, alleen dat er weinig tijd was deze week ivm Hemelvaartsdag
 
-Wat ging niet goed?
+**Wat ging niet goed?**
   We hadden een probleempje met de indexpagina, deze stond 2x in de route, een keer onder '/' en nog een ander onder '/index'
