@@ -11,7 +11,7 @@
 
    **Heeft gewerkt aan:** 
 
-   Activiteitenpagina
+    Activiteitenpagina
 
 **Yustin:**
 
