@@ -9,6 +9,7 @@
   **Yaimo:**
 
   **Heeft gewerkt aan:**
+Activiteiten pagina aangemaakt en in de navbar gezet.
 
 
 
