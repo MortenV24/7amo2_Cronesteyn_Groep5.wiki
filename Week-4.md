@@ -15,7 +15,7 @@
 
 **Yustin:**
 
-  ** Heeft gewerkt aan: **
+  **Heeft gewerkt aan:**
 
     Parkverenigingen
 
