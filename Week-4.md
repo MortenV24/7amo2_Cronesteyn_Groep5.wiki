@@ -2,7 +2,7 @@
 
 **Morten:**
 
-   **Heeft gewerkt aan: **
+   **Heeft gewerkt aan:**
 
     Homepage
 
